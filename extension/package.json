@@ -1,0 +1,16 @@
+{
+  "name": "keyboard-fixer-extension",
+  "version": "0.2.2",
+  "private": true,
+  "description": "Chrome extension: fix text typed on the wrong keyboard layout.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "zip": "node scripts/zip.mjs"
+  },
+  "dependencies": {
+    "@keyboard-fixer/core": "*"
+  }
+}

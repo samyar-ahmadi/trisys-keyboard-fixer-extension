@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تنظیمات · اصلاح‌گر کیبورد</title>
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/ui.css" />
+  </head>
+  <body class="kf-options">
+    <div class="sa-page kf-wrap">
+      <header class="kf-head kf-head--page">
+        <span class="kf-title kf-title--page">اصلاح‌گر کیبورد</span>
+        <span class="kf-version sa-mono">v0.2.2</span>
+      </header>
+
+      <h1>تنظیمات اصلاح‌گر کیبورد</h1>
+      <p class="sa-muted kf-intro">
+        روش تبدیل را انتخاب کنید. تغییرها خودکار ذخیره می‌شوند و در همان لحظه روی همه‌ی صفحه‌ها اثر
+        می‌گذارند.
+      </p>
+
+      <section class="sa-card kf-card" aria-labelledby="kf-mode-title">
+        <h2 id="kf-mode-title" class="kf-card-title">روش تبدیل</h2>
+        <div class="sa-seg kf-seg" role="group" aria-label="روش تبدیل">
+          <button type="button" data-mode="auto" aria-pressed="true">خودکار</button>
+          <button type="button" data-mode="en-to-fa" aria-pressed="false">انگلیسی به فارسی</button>
+          <button type="button" data-mode="fa-to-en" aria-pressed="false">فارسی به انگلیسی</button>
+        </div>
+        <p class="kf-hint sa-muted">
+          در حالت خودکار، نسبت حروف فارسی و انگلیسی تعیین می‌کند متن باید به کدام زبان تبدیل شود.
+        </p>
+
+        <h3 class="kf-sub-title">پوسته</h3>
+        <div class="sa-seg kf-seg" role="group" aria-label="پوسته">
+          <button type="button" data-theme-option="system" aria-pressed="true">سیستم</button>
+          <button type="button" data-theme-option="light" aria-pressed="false">روشن</button>
+          <button type="button" data-theme-option="dark" aria-pressed="false">تیره</button>
+        </div>
+      </section>
+
+      <section class="sa-card kf-card" aria-labelledby="kf-shortcut-title">
+        <h2 id="kf-shortcut-title" class="kf-card-title">میانبر صفحه‌کلید</h2>
+        <div class="kf-shortcut-row">
+          <span class="kf-label kf-label--inline">میانبر فعلی</span>
+          <kbd id="kf-shortcut" class="kf-kbd">…</kbd>
+        </div>
+        <button id="kf-shortcut-btn" type="button" class="sa-btn sa-btn--secondary">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M15 3h6v6" />
+            <path d="M10 14 21 3" />
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+          </svg>
+          تغییر میانبر در کروم
+        </button>
+        <p class="kf-hint sa-muted">
+          میانبر <span dir="ltr">Alt+Shift+C</span> داخل صفحه‌ها کار می‌کند و نیاز به تنظیم ندارد. کروم
+          این ترکیب را به‌عنوان میانبر افزونه ثبت نمی‌کند، پس اگر می‌خواهید میانبر دیگری داشته باشید، این
+          دکمه صفحه‌ی میانبرهای کروم را باز می‌کند؛ در آنجا افزونه‌ی «اصلاح‌گر کیبورد» را پیدا کنید و
+          میانبر دلخواه بگذارید.
+        </p>
+      </section>
+    </div>
+    <script type="module" src="/src/options.ts"></script>
+  </body>
+</html>
